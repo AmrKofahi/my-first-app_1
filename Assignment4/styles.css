@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F8FAFC;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  padding: 32px 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #0F172A;
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.column {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.column-header h2 {
+  color: #0F172A;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.task {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+  padding: 16px;
+}
+
+.task h3 {
+  color: #0F172A;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.task p {
+  color: #64748B;
+  font-size: 15px;
+}
+
+.tag {
+  align-self: flex-end;
+  background-color: var(--bg);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 6px;
+  margin-top: 6px;
+}
+
+.todo {
+  --bg: #DBEAFE;
+  --text: #1D4ED8;
+}
+
+.doing {
+  --bg: #FEF3C7;
+  --text: #92400E;
+}
+
+.done {
+  --bg: #DCFCE7;
+  --text: #166534;
+}
